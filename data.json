@@ -5,7 +5,7 @@
     "tz": "America/New_York"
   },
   "deals": {
-    "as_of": "2026-11-30 07:56 AM ET",
+    "as_of": "2026-12-01 07:56 AM ET",
     "items": [
       {
         "name": "KAYALI Vanilla | 28 EDP",
@@ -19,8 +19,8 @@
           "10ml Travel Spray": "$29.00",
           "1.5ml": "$4.00"
         },
-        "promo": "Enjoy up to 30% off your fave scents.",
-        "as_of": "2026-11-30 07:56 AM ET",
+        "promo": "Subscribe and get 10% off your first order!",
+        "as_of": "2026-12-01 07:56 AM ET",
         "note": "List prices shown; sale prices may apply at checkout"
       },
       {
@@ -48,8 +48,8 @@
           "10ml Travel Spray": "$29.00",
           "1.5ml": "$4.00"
         },
-        "promo": "Enjoy up to 30% off your fave scents.",
-        "as_of": "2026-11-30 07:56 AM ET",
+        "promo": "Subscribe and get 10% off your first order!",
+        "as_of": "2026-12-01 07:56 AM ET",
         "note": "List prices shown; sale prices may apply at checkout"
       },
       {
@@ -63,8 +63,8 @@
           "10ml Miniature": "$32.00",
           "1.5ml": "$4.00"
         },
-        "promo": "Enjoy up to 30% off your fave scents.",
-        "as_of": "2026-11-30 07:56 AM ET",
+        "promo": "Subscribe and get 10% off your first order!",
+        "as_of": "2026-12-01 07:56 AM ET",
         "note": "List prices shown; sale prices may apply at checkout"
       },
       {
@@ -143,7 +143,7 @@
   },
   "fun_things": {
     "source": "Fun Things To Do bot",
-    "as_of": "2026-11-30 08:00 AM ET",
+    "as_of": "2026-12-01 07:58 AM ET",
     "items": [
       {
         "name": "Holiday Victorian Afternoon Tea",
@@ -153,25 +153,11 @@
         "link": "https://mathishouse600main.com/the-tea-room-at-600-main/"
       },
       {
-        "name": "Free Trivia Night at Battle River Brewery",
-        "datetime": "Mon Nov 30, 2026 \u00b7 7:30 PM",
-        "place": "Battle River Brewing, 69 Main Street, Toms River",
-        "price": "Free (food and drinks purchased separately)",
-        "link": "https://oceancountytourism.com/event/free-trivia-night-at-battle-river-brewery/2026-11-30/"
-      },
-      {
-        "name": "Free Art Classes for Income Eligible Families",
-        "datetime": "Mon Nov 30, 2026",
-        "place": "TRAC Toms River Artist Community, 40 Main Street, Toms River",
-        "price": "Free for NJ SNAP families (proof of benefits required)",
-        "link": "https://oceancountytourism.com/event/free-art-classes-for-income-eligible-families/2026-11-30/"
-      },
-      {
-        "name": "Adaptive Winter Cornhole League",
-        "datetime": "Mon Nov 30, 2026 \u00b7 6\u20138 PM (10-week Monday league through Feb 1, 2027; payment due Nov 30)",
-        "place": "Fun Bags Cornhole Lounge, 452 Route 37 East, Suite 2, Toms River",
-        "price": "$150 plus tax per player",
-        "link": "https://oceancountytourism.com/event/88498/2026-11-30/"
+        "name": "Sparks's Cup Mario Kart Race Day!",
+        "datetime": "Tue Dec 1, 2026 \u00b7 5:30\u20137:30 PM",
+        "place": "Ocean County Library Toms River Branch, Sparks's Lab (Makerspace), 101 Washington Street, Toms River",
+        "price": "Free (library program; first come, first served; makers under 9 need an adult)",
+        "link": "https://theoceancountylibrary.libnet.info/event/17769969"
       },
       {
         "name": "A Victorian Christmas: Ghosts, Goblins, and Gumdrops",
@@ -193,6 +179,13 @@
         "place": "Mathis House, 600 Main Street, Toms River",
         "price": "$80 per person",
         "link": "https://mathishouse600main.com/upcoming-inn-events/"
+      },
+      {
+        "name": "Free Art Classes for Income Eligible Families",
+        "datetime": "Wed Dec 2, 2026",
+        "place": "TRAC Toms River Artist Community, 40 Main Street, Toms River",
+        "price": "Free for NJ SNAP families (proof of benefits required)",
+        "link": "https://oceancountytourism.com/event/free-art-classes-for-income-eligible-families/2026-12-02/"
       },
       {
         "name": "Ocean County Christmas Tree Lighting Ceremony",
@@ -403,6 +396,13 @@
         "place": "Center Court, Ocean County Mall, 1201 Hooper Avenue, Toms River",
         "price": "Photos available for purchase; reservations recommended",
         "link": "https://tomsriver.org/pet-photos-with-santa-ocean-county-mall-2026/"
+      },
+      {
+        "name": "GPAA Winter Dance Showcase: The Nutcracker",
+        "datetime": "Mon Dec 14, 2026 \u00b7 5 PM & 7:30 PM",
+        "place": "Grunin Center Main Stage, 1 College Drive, Toms River",
+        "price": "$15 (tickets on sale soon)",
+        "link": "https://www.grunincenter.org/events/gpaa-winter-dance-showcase-the-nutcracker/"
       },
       {
         "name": "Toms River Multigenerational Orchestra Concert",
