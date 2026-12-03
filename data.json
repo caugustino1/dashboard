@@ -5,7 +5,7 @@
     "tz": "America/New_York"
   },
   "deals": {
-    "as_of": "2026-12-02 07:56 AM ET",
+    "as_of": "2026-12-03 07:51 AM ET",
     "items": [
       {
         "name": "KAYALI Vanilla | 28 EDP",
@@ -20,7 +20,7 @@
           "1.5ml": "$4.00"
         },
         "promo": "Subscribe and get 10% off your first order!",
-        "as_of": "2026-12-02 07:56 AM ET",
+        "as_of": "2026-12-03 07:51 AM ET",
         "note": "List prices shown; sale prices may apply at checkout"
       },
       {
@@ -49,7 +49,7 @@
           "1.5ml": "$4.00"
         },
         "promo": "Subscribe and get 10% off your first order!",
-        "as_of": "2026-12-02 07:56 AM ET",
+        "as_of": "2026-12-03 07:51 AM ET",
         "note": "List prices shown; sale prices may apply at checkout"
       },
       {
@@ -64,7 +64,7 @@
           "1.5ml": "$4.00"
         },
         "promo": "Subscribe and get 10% off your first order!",
-        "as_of": "2026-12-02 07:56 AM ET",
+        "as_of": "2026-12-03 07:51 AM ET",
         "note": "List prices shown; sale prices may apply at checkout"
       },
       {
@@ -143,7 +143,7 @@
   },
   "fun_things": {
     "source": "Fun Things To Do bot",
-    "as_of": "2026-12-02 07:59 AM ET",
+    "as_of": "2026-12-03 07:52 AM ET",
     "items": [
       {
         "name": "Holiday Victorian Afternoon Tea",
@@ -151,27 +151,6 @@
         "place": "Mathis House, 600 Main Street, Toms River",
         "price": "Reservations and advance payment required; 10% off seniors/military Mon and Wed",
         "link": "https://mathishouse600main.com/the-tea-room-at-600-main/"
-      },
-      {
-        "name": "Free Art Classes for Income Eligible Families",
-        "datetime": "Wed Dec 2, 2026",
-        "place": "TRAC Toms River Artist Community, 40 Main Street, Toms River",
-        "price": "Free for NJ SNAP families (proof of benefits required)",
-        "link": "https://oceancountytourism.com/event/free-art-classes-for-income-eligible-families/2026-12-02/"
-      },
-      {
-        "name": "Ocean County Christmas Tree Lighting Ceremony",
-        "datetime": "Wed Dec 2, 2026 \u00b7 4:45 PM",
-        "place": "Ocean County Administration Building West Lawn, 101 Hooper Ave, Toms River",
-        "price": "Free",
-        "link": "https://oceancountytourism.com/event/ocean-countys-christmas-tree-lighting-ceremony/"
-      },
-      {
-        "name": "Open House Night of Shopping & Sing-a-long",
-        "datetime": "Wed Dec 2, 2026 \u00b7 6:30 PM",
-        "place": "Mathis House, 600 Main Street, Toms River",
-        "price": "Free",
-        "link": "https://mathishouse600main.com/upcoming-inn-events/"
       },
       {
         "name": "Tea and Scones with Santa",
@@ -508,6 +487,13 @@
         "place": "Lecture Room, Cattus Island County Park, 1170 Cattus Island Blvd, Toms River",
         "price": "Free (People's Choice voting)",
         "link": "https://oceancountytourism.com/event/festival-of-trees-2/2026-12-23/"
+      },
+      {
+        "name": "Christmas Eve Worship",
+        "datetime": "Thu Dec 24, 2026 \u00b7 2 PM Traditional; 4 PM Family; 5:30 PM Contemporary; 8 PM Traditional",
+        "place": "Presbyterian Church of Toms River, 1070 Hooper Avenue, Toms River",
+        "price": "Free",
+        "link": "https://pctr.org/Christmas"
       },
       {
         "name": "Cattus Island Gingerbread House Contest",
