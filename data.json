@@ -5,7 +5,7 @@
     "tz": "America/New_York"
   },
   "deals": {
-    "as_of": "2026-12-03 07:51 AM ET",
+    "as_of": "2026-12-04 07:54 AM ET",
     "items": [
       {
         "name": "KAYALI Vanilla | 28 EDP",
@@ -20,7 +20,7 @@
           "1.5ml": "$4.00"
         },
         "promo": "Subscribe and get 10% off your first order!",
-        "as_of": "2026-12-03 07:51 AM ET",
+        "as_of": "2026-12-04 07:54 AM ET",
         "note": "List prices shown; sale prices may apply at checkout"
       },
       {
@@ -49,7 +49,7 @@
           "1.5ml": "$4.00"
         },
         "promo": "Subscribe and get 10% off your first order!",
-        "as_of": "2026-12-03 07:51 AM ET",
+        "as_of": "2026-12-04 07:54 AM ET",
         "note": "List prices shown; sale prices may apply at checkout"
       },
       {
@@ -64,7 +64,7 @@
           "1.5ml": "$4.00"
         },
         "promo": "Subscribe and get 10% off your first order!",
-        "as_of": "2026-12-03 07:51 AM ET",
+        "as_of": "2026-12-04 07:54 AM ET",
         "note": "List prices shown; sale prices may apply at checkout"
       },
       {
@@ -143,7 +143,7 @@
   },
   "fun_things": {
     "source": "Fun Things To Do bot",
-    "as_of": "2026-12-03 07:52 AM ET",
+    "as_of": "2026-12-04 07:55 AM ET",
     "items": [
       {
         "name": "Holiday Victorian Afternoon Tea",
@@ -151,13 +151,6 @@
         "place": "Mathis House, 600 Main Street, Toms River",
         "price": "Reservations and advance payment required; 10% off seniors/military Mon and Wed",
         "link": "https://mathishouse600main.com/the-tea-room-at-600-main/"
-      },
-      {
-        "name": "Tea and Scones with Santa",
-        "datetime": "Thu Dec 3, 2026 \u00b7 6:30 PM",
-        "place": "Mathis House, 600 Main Street, Toms River",
-        "price": "$20 adults, $10 children",
-        "link": "https://mathishouse600main.com/upcoming-inn-events/"
       },
       {
         "name": "Downtown Toms River Tree Lighting",
@@ -185,7 +178,7 @@
         "datetime": "Sat Dec 5, 2026 \u00b7 11 AM\u20134 PM",
         "place": "Washington Street, downtown Toms River",
         "price": "See event page",
-        "link": "https://tomsriver.org/downtown-toms-river-to-kick-off-holiday-season-with-annual-christmas-tree-lighting/"
+        "link": "https://tomsriver.org/downtown-toms-rivers-winter-wonderland-returns-for-a-festive-holiday-celebration/"
       },
       {
         "name": "OCC Concert Band: Magic of the Season",
@@ -293,6 +286,13 @@
         "link": "https://www.grunincenter.org/events/westminster-concert-bell-choir/"
       },
       {
+        "name": "Broadway for the Holidays",
+        "datetime": "Fri Dec 11\u2013Sun Dec 20, 2026 \u00b7 Fri 7:30 PM; Sat 2 & 7:30 PM; Sun 2 PM (see event page for all dates)",
+        "place": "Grunin Center Black Box Theater, Bldg 11B, 1 College Drive, Toms River",
+        "price": "$26 adults, $24 seniors, $22 students",
+        "link": "https://www.grunincenter.org/events/broadway-for-the-holidays/"
+      },
+      {
         "name": "The Nutcracker",
         "datetime": "Sat Dec 12, 2026 \u00b7 1 PM & 4 PM",
         "place": "Grunin Center Main Stage, 1 College Drive, Toms River",
@@ -370,6 +370,13 @@
         "link": "https://oceancountytourism.com/event/free-trivia-night-at-battle-river-brewery/2026-12-14/"
       },
       {
+        "name": "Pictures with Santa and Free Ice Skating at Winding River",
+        "datetime": "Mon Dec 14\u2013Fri Dec 18, 2026 \u00b7 Santa 5\u20137 PM; free skate 4\u20138 PM",
+        "place": "Winding River Ice Rink, 1211 Whitesville Road, Toms River",
+        "price": "Free ice skating; see event page for photos",
+        "link": "https://www.shorenewsnetwork.com/toms-river-offers-pictures-with-santa-and-free-ice-skating-five-nights-in-december/"
+      },
+      {
         "name": "Open House Night of Shopping & Sing-a-long",
         "datetime": "Tue Dec 15, 2026 \u00b7 6:30 PM",
         "place": "Mathis House, 600 Main Street, Toms River",
@@ -405,13 +412,6 @@
         "link": "https://mathishouse600main.com/upcoming-inn-events/"
       },
       {
-        "name": "Pictures with Santa and Free Ice Skating at Winding River",
-        "datetime": "Mon Dec 14\u2013Fri Dec 18, 2026 \u00b7 Santa 5\u20137 PM; free skate 4\u20138 PM",
-        "place": "Winding River Ice Rink, 1211 Whitesville Road, Toms River",
-        "price": "Free ice skating; see event page for photos",
-        "link": "https://www.shorenewsnetwork.com/toms-river-offers-pictures-with-santa-and-free-ice-skating-five-nights-in-december/"
-      },
-      {
         "name": "Most Wonderful Time of the Year Murder Mystery",
         "datetime": "Sat Dec 19, 2026 \u00b7 7 PM",
         "place": "Mathis House, 600 Main Street, Toms River",
@@ -424,13 +424,6 @@
         "place": "Grunin Center Main Stage, 1 College Drive, Toms River",
         "price": "$48 / $42",
         "link": "https://www.grunincenter.org/events/tartan-terrors-celtic-christmas-spectacular/"
-      },
-      {
-        "name": "Broadway for the Holidays",
-        "datetime": "Fri Dec 11\u2013Sun Dec 20, 2026 \u00b7 Fri 7:30 PM; Sat 2 & 7:30 PM; Sun 2 PM (see event page for all dates)",
-        "place": "Grunin Center Black Box Theater, Bldg 11B, 1 College Drive, Toms River",
-        "price": "$26 adults, $24 seniors, $22 students",
-        "link": "https://www.grunincenter.org/events/broadway-for-the-holidays/"
       },
       {
         "name": "Sensory Friendly Haircuts",
@@ -643,6 +636,34 @@
         "link": "https://mathishouse600main.com/upcoming-inn-events/"
       },
       {
+        "name": "Daddy Daughter Tea Party",
+        "datetime": "Wed Feb 3, 2027 \u00b7 6:30 PM",
+        "place": "Mathis House, 600 Main Street, Toms River",
+        "price": "$20 adults, $10 children",
+        "link": "https://mathishouse600main.com/upcoming-inn-events/"
+      },
+      {
+        "name": "Mommy and Me Tea Party",
+        "datetime": "Thu Feb 4, 2027 \u00b7 6:30 PM",
+        "place": "Mathis House, 600 Main Street, Toms River",
+        "price": "$20 adults, $10 children",
+        "link": "https://mathishouse600main.com/upcoming-inn-events/"
+      },
+      {
+        "name": "Titanic Tea Murder Mystery Dinner Show",
+        "datetime": "Fri Feb 5, 2027 \u00b7 7 PM",
+        "place": "Mathis House, 600 Main Street, Toms River",
+        "price": "$75 adults; 10% off seniors 65+/military",
+        "link": "https://mathishouse600main.com/upcoming-inn-events/"
+      },
+      {
+        "name": "Bridgerton Murder Mystery Dinner Show",
+        "datetime": "Sat Feb 6, 2027 \u00b7 7 PM",
+        "place": "Mathis House, 600 Main Street, Toms River",
+        "price": "$75 adults; 10% off seniors 65+/military",
+        "link": "https://mathishouse600main.com/upcoming-inn-events/"
+      },
+      {
         "name": "Ocean Comedy presents Pat McGann",
         "datetime": "Sat Feb 6, 2027 \u00b7 7:30 PM",
         "place": "Grunin Center Main Stage, 1 College Drive, Toms River",
@@ -657,6 +678,13 @@
         "link": "https://oceancountyhistory.org/ochs-events/"
       },
       {
+        "name": "Princess Tea with Elsa",
+        "datetime": "Wed Feb 10, 2027 \u00b7 6:30 PM",
+        "place": "Mathis House, 600 Main Street, Toms River",
+        "price": "$20 adults, $10 children",
+        "link": "https://mathishouse600main.com/upcoming-inn-events/"
+      },
+      {
         "name": "Ben Lougheed, Classical Guitar",
         "datetime": "Fri Feb 12, 2027 \u00b7 2 PM",
         "place": "Grunin Center B\u00f6sendorfer Recital Room, 1 College Drive, Toms River",
@@ -664,11 +692,67 @@
         "link": "https://www.grunincenter.org/events/ben-lougheed-classical-guitar/"
       },
       {
+        "name": "Titanic, The Murder Mystery Dinner Show",
+        "datetime": "Fri Feb 12, 2027 \u00b7 7 PM",
+        "place": "Mathis House, 600 Main Street, Toms River",
+        "price": "$75 adults; 10% off seniors 65+/military",
+        "link": "https://mathishouse600main.com/upcoming-inn-events/"
+      },
+      {
+        "name": "Valentine\u2019s Romantic Steak Dinner",
+        "datetime": "Sat Feb 13, 2027 \u00b7 7 PM",
+        "place": "Mathis House, 600 Main Street, Toms River",
+        "price": "$75 adults; 10% off seniors 65+/military",
+        "link": "https://mathishouse600main.com/upcoming-inn-events/"
+      },
+      {
+        "name": "Love at First Note: Name That Tune Bingo",
+        "datetime": "Wed Feb 17, 2027 \u00b7 6 PM",
+        "place": "Mathis House, 600 Main Street, Toms River",
+        "price": "$25 per person",
+        "link": "https://mathishouse600main.com/upcoming-inn-events/"
+      },
+      {
+        "name": "Galentine\u2019s Dinner with Karaoke Contest",
+        "datetime": "Fri Feb 19, 2027 \u00b7 7 PM",
+        "place": "Mathis House, 600 Main Street, Toms River",
+        "price": "$40 per person",
+        "link": "https://mathishouse600main.com/upcoming-inn-events/"
+      },
+      {
+        "name": "The Secret Heart Speakeasy with Live Jazz Band",
+        "datetime": "Sat Feb 20, 2027 \u00b7 7 PM",
+        "place": "Mathis House, 600 Main Street, Toms River",
+        "price": "$75 adults; 10% off seniors 65+/military",
+        "link": "https://mathishouse600main.com/upcoming-inn-events/"
+      },
+      {
+        "name": "Monthly Tea Club Meeting",
+        "datetime": "Tue Feb 23, 2027 \u00b7 6 PM",
+        "place": "Mathis House, 600 Main Street, Toms River",
+        "price": "Free",
+        "link": "https://mathishouse600main.com/upcoming-inn-events/"
+      },
+      {
+        "name": "Filipino Dinner with Karaoke Contest",
+        "datetime": "Fri Feb 26, 2027 \u00b7 7 PM",
+        "place": "Mathis House, 600 Main Street, Toms River",
+        "price": "$42 per person",
+        "link": "https://mathishouse600main.com/upcoming-inn-events/"
+      },
+      {
         "name": "Actors From The London Stage present Shakespeare\u2019s King Lear",
         "datetime": "Fri Feb 26\u2013Sat Feb 27, 2027 \u00b7 Fri 7 PM; Sat 2 PM",
         "place": "Grunin Center Main Stage, 1 College Drive, Toms River",
         "price": "$49 / $44",
         "link": "https://www.grunincenter.org/events/actors-from-the-london-stage-present-shakespeares-king-lear/"
+      },
+      {
+        "name": "Denim, Diamonds, and Dinner Country Themed Night with the Jeff Fodor Band",
+        "datetime": "Sat Feb 27, 2027 \u00b7 7 PM",
+        "place": "Mathis House, 600 Main Street, Toms River",
+        "price": "$75 adults; 10% off seniors 65+/military",
+        "link": "https://mathishouse600main.com/upcoming-inn-events/"
       },
       {
         "name": "The American Revolution on the Jersey Shore (talk by Michael S. Adelberg)",
