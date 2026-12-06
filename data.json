@@ -5,7 +5,7 @@
     "tz": "America/New_York"
   },
   "deals": {
-    "as_of": "2026-12-05 07:51 AM ET",
+    "as_of": "2026-12-06 07:50 AM ET",
     "items": [
       {
         "name": "KAYALI Vanilla | 28 EDP",
@@ -20,7 +20,7 @@
           "1.5ml": "$4.00"
         },
         "promo": "Subscribe and get 10% off your first order!",
-        "as_of": "2026-12-05 07:51 AM ET",
+        "as_of": "2026-12-06 07:50 AM ET",
         "note": "List prices shown; sale prices may apply at checkout"
       },
       {
@@ -49,7 +49,7 @@
           "1.5ml": "$4.00"
         },
         "promo": "Subscribe and get 10% off your first order!",
-        "as_of": "2026-12-05 07:51 AM ET",
+        "as_of": "2026-12-06 07:50 AM ET",
         "note": "List prices shown; sale prices may apply at checkout"
       },
       {
@@ -64,7 +64,7 @@
           "1.5ml": "$4.00"
         },
         "promo": "Subscribe and get 10% off your first order!",
-        "as_of": "2026-12-05 07:51 AM ET",
+        "as_of": "2026-12-06 07:50 AM ET",
         "note": "List prices shown; sale prices may apply at checkout"
       },
       {
@@ -132,53 +132,25 @@
       "Party size",
       "Platform"
     ],
-    "items": [
-      [
-        "Charlie's of Bay Head",
-        "Sat Dec 5, 2026, 8:30 PM ET",
-        "2",
-        "Booked by you"
-      ]
-    ]
+    "items": []
   },
   "fun_things": {
     "source": "Fun Things To Do bot",
-    "as_of": "2026-12-05 07:52 AM ET",
+    "as_of": "2026-12-06 07:52 AM ET",
     "items": [
+      {
+        "name": "Breakfast with Santa at Mathis House",
+        "datetime": "Sun Dec 6, 2026 \u00b7 9 AM",
+        "place": "Mathis House, 600 Main Street, Toms River",
+        "price": "$25 per person",
+        "link": "https://mathishouse600main.com/upcoming-inn-events/"
+      },
       {
         "name": "Holiday Victorian Afternoon Tea",
         "datetime": "Daily through Jan 24, 2027 \u00b7 11 AM and 3 PM",
         "place": "Mathis House, 600 Main Street, Toms River",
         "price": "Reservations and advance payment required; 10% off seniors/military Mon and Wed",
         "link": "https://mathishouse600main.com/the-tea-room-at-600-main/"
-      },
-      {
-        "name": "A Christmas Carol",
-        "datetime": "Sat Dec 5, 2026 \u00b7 1 PM",
-        "place": "Grunin Center Main Stage, 1 College Drive, Toms River",
-        "price": "$20 adults, $17 children 12 and under",
-        "link": "https://www.grunincenter.org/events/a-christmas-carol/"
-      },
-      {
-        "name": "Winter Wonderland",
-        "datetime": "Sat Dec 5, 2026 \u00b7 11 AM\u20134 PM",
-        "place": "Washington Street, downtown Toms River",
-        "price": "See event page",
-        "link": "https://tomsriver.org/downtown-toms-rivers-winter-wonderland-returns-for-a-festive-holiday-celebration/"
-      },
-      {
-        "name": "OCC Concert Band: Magic of the Season",
-        "datetime": "Sat Dec 5, 2026 \u00b7 7 PM",
-        "place": "Grunin Center Main Stage, 1 College Drive, Toms River",
-        "price": "$28 adults, $24 seniors, $14 children 12 and under",
-        "link": "https://www.grunincenter.org/events/occ-concert-band-magic-of-the-season/"
-      },
-      {
-        "name": "Yule Tide High Tea",
-        "datetime": "Sat Dec 5, 2026 \u00b7 7 PM",
-        "place": "Mathis House, 600 Main Street, Toms River",
-        "price": "$75 adults; 10% off seniors 65+/military",
-        "link": "https://mathishouse600main.com/upcoming-inn-events/"
       },
       {
         "name": "Save Barnegat Bay Winter Market",
@@ -188,18 +160,18 @@
         "link": "https://oceancountytourism.com/event/save-barnegat-bay-winter-market/2026-12-06/"
       },
       {
-        "name": "Christmas Joy Concert",
-        "datetime": "Sun Dec 6, 2026 \u00b7 4 PM",
-        "place": "Presbyterian Church of Toms River, 1070 Hooper Avenue, Toms River",
-        "price": "Free (tickets not required; free-will offering)",
-        "link": "https://pctr.org/ocean-classic-concerts/"
+        "name": "Let It Snow",
+        "datetime": "Sun Dec 6, 2026 \u00b7 12:30 PM",
+        "place": "Robert J. Novins Planetarium, Ocean County College, 1 College Drive, Toms River",
+        "price": "Tickets required (ages 3+); see event page",
+        "link": "https://www.ocean.edu/event/let-it-snow-9/2026-12-06/"
       },
       {
-        "name": "Breakfast with Santa at Mathis House",
-        "datetime": "Sun Dec 6, 2026 \u00b7 9 AM",
-        "place": "Mathis House, 600 Main Street, Toms River",
-        "price": "$25 per person",
-        "link": "https://mathishouse600main.com/upcoming-inn-events/"
+        "name": "Laser Holidays",
+        "datetime": "Sun Dec 6, 2026 \u00b7 1:30 PM",
+        "place": "Robert J. Novins Planetarium, Ocean County College, 1 College Drive, Toms River",
+        "price": "Tickets required (ages 3+); see event page",
+        "link": "https://www.ocean.edu/event/laser-holidays-7/2026-12-06/"
       },
       {
         "name": "Toms River Police Foundation Jingle Bells Run",
@@ -207,6 +179,27 @@
         "place": "Downtown Toms River, 101 Washington Street",
         "price": "Registration open; see event page",
         "link": "https://www.tomsriverpolicefoundation.org/jingle-bells-run"
+      },
+      {
+        "name": "Season of Light with Startalk",
+        "datetime": "Sun Dec 6, 2026 \u00b7 3 PM",
+        "place": "Robert J. Novins Planetarium, Ocean County College, 1 College Drive, Toms River",
+        "price": "Tickets required (ages 3+); see event page",
+        "link": "https://www.ocean.edu/event/season-of-light-with-startalk-2/2026-12-06/"
+      },
+      {
+        "name": "Christmas Joy Concert",
+        "datetime": "Sun Dec 6, 2026 \u00b7 4 PM",
+        "place": "Presbyterian Church of Toms River, 1070 Hooper Avenue, Toms River",
+        "price": "Free (tickets not required; free-will offering)",
+        "link": "https://pctr.org/ocean-classic-concerts/"
+      },
+      {
+        "name": "Free Art Classes for Income Eligible Families",
+        "datetime": "Mon Dec 7, 2026 \u00b7 time not listed",
+        "place": "TRAC Toms River Artist Community, 40 Main Street, Toms River",
+        "price": "Free for NJ SNAP families (proof required)",
+        "link": "https://oceancountytourism.com/event/free-art-classes-for-income-eligible-families/2026-12-07/"
       },
       {
         "name": "Toms River Multigenerational Orchestra Concert",
@@ -256,6 +249,13 @@
         "place": "Baker's Water Street Bar & Grille, 4 Robbins Pkwy, Toms River",
         "price": "Reservations recommended; bring a new toy for Toys for Tots",
         "link": "https://www.waterstreetnj.com/schedule/dinner-with-santa"
+      },
+      {
+        "name": "Discarded Worlds! Astronomical Ideas That Were Almost Correct\u2026",
+        "datetime": "Fri Dec 11, 2026 \u00b7 7 PM",
+        "place": "Robert J. Novins Planetarium, Ocean County College, 1 College Drive, Toms River",
+        "price": "Free public lecture",
+        "link": "https://www.ocean.edu/event/discarded-worlds-astronomical-ideas-that-were-almost-correct/2026-12-11/"
       },
       {
         "name": "Christmas Bridgerton Murder Mystery",
