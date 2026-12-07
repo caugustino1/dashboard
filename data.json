@@ -5,7 +5,7 @@
     "tz": "America/New_York"
   },
   "deals": {
-    "as_of": "2026-12-06 07:50 AM ET",
+    "as_of": "2026-12-07 08:00 AM ET",
     "items": [
       {
         "name": "KAYALI Vanilla | 28 EDP",
@@ -20,7 +20,7 @@
           "1.5ml": "$4.00"
         },
         "promo": "Subscribe and get 10% off your first order!",
-        "as_of": "2026-12-06 07:50 AM ET",
+        "as_of": "2026-12-07 08:00 AM ET",
         "note": "List prices shown; sale prices may apply at checkout"
       },
       {
@@ -49,7 +49,7 @@
           "1.5ml": "$4.00"
         },
         "promo": "Subscribe and get 10% off your first order!",
-        "as_of": "2026-12-06 07:50 AM ET",
+        "as_of": "2026-12-07 08:00 AM ET",
         "note": "List prices shown; sale prices may apply at checkout"
       },
       {
@@ -64,7 +64,7 @@
           "1.5ml": "$4.00"
         },
         "promo": "Subscribe and get 10% off your first order!",
-        "as_of": "2026-12-06 07:50 AM ET",
+        "as_of": "2026-12-07 08:00 AM ET",
         "note": "List prices shown; sale prices may apply at checkout"
       },
       {
@@ -136,63 +136,14 @@
   },
   "fun_things": {
     "source": "Fun Things To Do bot",
-    "as_of": "2026-12-06 07:52 AM ET",
+    "as_of": "2026-12-07 08:01 AM ET",
     "items": [
-      {
-        "name": "Breakfast with Santa at Mathis House",
-        "datetime": "Sun Dec 6, 2026 \u00b7 9 AM",
-        "place": "Mathis House, 600 Main Street, Toms River",
-        "price": "$25 per person",
-        "link": "https://mathishouse600main.com/upcoming-inn-events/"
-      },
       {
         "name": "Holiday Victorian Afternoon Tea",
         "datetime": "Daily through Jan 24, 2027 \u00b7 11 AM and 3 PM",
         "place": "Mathis House, 600 Main Street, Toms River",
         "price": "Reservations and advance payment required; 10% off seniors/military Mon and Wed",
         "link": "https://mathishouse600main.com/the-tea-room-at-600-main/"
-      },
-      {
-        "name": "Save Barnegat Bay Winter Market",
-        "datetime": "Sat Dec 5\u2013Sun Dec 6, 2026 \u00b7 Sat 2\u20138 PM; Sun 11 AM\u20134 PM",
-        "place": "Save Barnegat Bay, 117 Haines Road, Toms River",
-        "price": "See event page",
-        "link": "https://oceancountytourism.com/event/save-barnegat-bay-winter-market/2026-12-06/"
-      },
-      {
-        "name": "Let It Snow",
-        "datetime": "Sun Dec 6, 2026 \u00b7 12:30 PM",
-        "place": "Robert J. Novins Planetarium, Ocean County College, 1 College Drive, Toms River",
-        "price": "Tickets required (ages 3+); see event page",
-        "link": "https://www.ocean.edu/event/let-it-snow-9/2026-12-06/"
-      },
-      {
-        "name": "Laser Holidays",
-        "datetime": "Sun Dec 6, 2026 \u00b7 1:30 PM",
-        "place": "Robert J. Novins Planetarium, Ocean County College, 1 College Drive, Toms River",
-        "price": "Tickets required (ages 3+); see event page",
-        "link": "https://www.ocean.edu/event/laser-holidays-7/2026-12-06/"
-      },
-      {
-        "name": "Toms River Police Foundation Jingle Bells Run",
-        "datetime": "Sun Dec 6, 2026 \u00b7 Kiddie Dash 2:45 PM; 1-mile 3 PM; 5K 3:30 PM",
-        "place": "Downtown Toms River, 101 Washington Street",
-        "price": "Registration open; see event page",
-        "link": "https://www.tomsriverpolicefoundation.org/jingle-bells-run"
-      },
-      {
-        "name": "Season of Light with Startalk",
-        "datetime": "Sun Dec 6, 2026 \u00b7 3 PM",
-        "place": "Robert J. Novins Planetarium, Ocean County College, 1 College Drive, Toms River",
-        "price": "Tickets required (ages 3+); see event page",
-        "link": "https://www.ocean.edu/event/season-of-light-with-startalk-2/2026-12-06/"
-      },
-      {
-        "name": "Christmas Joy Concert",
-        "datetime": "Sun Dec 6, 2026 \u00b7 4 PM",
-        "place": "Presbyterian Church of Toms River, 1070 Hooper Avenue, Toms River",
-        "price": "Free (tickets not required; free-will offering)",
-        "link": "https://pctr.org/ocean-classic-concerts/"
       },
       {
         "name": "Free Art Classes for Income Eligible Families",
