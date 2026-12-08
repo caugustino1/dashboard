@@ -5,7 +5,7 @@
     "tz": "America/New_York"
   },
   "deals": {
-    "as_of": "2026-12-07 08:00 AM ET",
+    "as_of": "2026-12-08 07:59 AM ET",
     "items": [
       {
         "name": "KAYALI Vanilla | 28 EDP",
@@ -20,7 +20,7 @@
           "1.5ml": "$4.00"
         },
         "promo": "Subscribe and get 10% off your first order!",
-        "as_of": "2026-12-07 08:00 AM ET",
+        "as_of": "2026-12-08 07:59 AM ET",
         "note": "List prices shown; sale prices may apply at checkout"
       },
       {
@@ -49,7 +49,7 @@
           "1.5ml": "$4.00"
         },
         "promo": "Subscribe and get 10% off your first order!",
-        "as_of": "2026-12-07 08:00 AM ET",
+        "as_of": "2026-12-08 07:59 AM ET",
         "note": "List prices shown; sale prices may apply at checkout"
       },
       {
@@ -64,7 +64,7 @@
           "1.5ml": "$4.00"
         },
         "promo": "Subscribe and get 10% off your first order!",
-        "as_of": "2026-12-07 08:00 AM ET",
+        "as_of": "2026-12-08 07:59 AM ET",
         "note": "List prices shown; sale prices may apply at checkout"
       },
       {
@@ -136,7 +136,7 @@
   },
   "fun_things": {
     "source": "Fun Things To Do bot",
-    "as_of": "2026-12-07 08:01 AM ET",
+    "as_of": "2026-12-08 07:59 AM ET",
     "items": [
       {
         "name": "Holiday Victorian Afternoon Tea",
@@ -144,27 +144,6 @@
         "place": "Mathis House, 600 Main Street, Toms River",
         "price": "Reservations and advance payment required; 10% off seniors/military Mon and Wed",
         "link": "https://mathishouse600main.com/the-tea-room-at-600-main/"
-      },
-      {
-        "name": "Free Art Classes for Income Eligible Families",
-        "datetime": "Mon Dec 7, 2026 \u00b7 time not listed",
-        "place": "TRAC Toms River Artist Community, 40 Main Street, Toms River",
-        "price": "Free for NJ SNAP families (proof required)",
-        "link": "https://oceancountytourism.com/event/free-art-classes-for-income-eligible-families/2026-12-07/"
-      },
-      {
-        "name": "Toms River Multigenerational Orchestra Concert",
-        "datetime": "Mon Dec 7, 2026 \u00b7 7 PM",
-        "place": "Silver Ridge Park North, Toms River",
-        "price": "See event page",
-        "link": "https://www.trmo.org/2026/08/17/concert-schedule/"
-      },
-      {
-        "name": "Free Trivia Night at Battle River Brewery",
-        "datetime": "Mon Dec 7, 2026 \u00b7 7:30 PM",
-        "place": "Battle River Brewing, 69 Main Street, Toms River",
-        "price": "Free (food and drinks purchased separately)",
-        "link": "https://oceancountytourism.com/event/free-trivia-night-at-battle-river-brewery/2026-12-07/"
       },
       {
         "name": "Christmas Name That Tune Bingo",
