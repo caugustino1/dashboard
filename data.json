@@ -5,7 +5,7 @@
     "tz": "America/New_York"
   },
   "deals": {
-    "as_of": "2026-12-09 07:57 AM ET",
+    "as_of": "2026-12-10 07:50 AM ET",
     "items": [
       {
         "name": "KAYALI Vanilla | 28 EDP",
@@ -20,7 +20,7 @@
           "1.5ml": "$4.00"
         },
         "promo": "Subscribe and get 10% off your first order!",
-        "as_of": "2026-12-09 07:57 AM ET",
+        "as_of": "2026-12-10 07:50 AM ET",
         "note": "List prices shown; sale prices may apply at checkout"
       },
       {
@@ -49,7 +49,7 @@
           "1.5ml": "$4.00"
         },
         "promo": "Subscribe and get 10% off your first order!",
-        "as_of": "2026-12-09 07:57 AM ET",
+        "as_of": "2026-12-10 07:50 AM ET",
         "note": "List prices shown; sale prices may apply at checkout"
       },
       {
@@ -64,7 +64,7 @@
           "1.5ml": "$4.00"
         },
         "promo": "Subscribe and get 10% off your first order!",
-        "as_of": "2026-12-09 07:57 AM ET",
+        "as_of": "2026-12-10 07:50 AM ET",
         "note": "List prices shown; sale prices may apply at checkout"
       },
       {
@@ -136,7 +136,7 @@
   },
   "fun_things": {
     "source": "Fun Things To Do bot",
-    "as_of": "2026-12-09 07:57 AM ET",
+    "as_of": "2026-12-10 07:50 AM ET",
     "items": [
       {
         "name": "Holiday Victorian Afternoon Tea",
@@ -144,27 +144,6 @@
         "place": "Mathis House, 600 Main Street, Toms River",
         "price": "Reservations and advance payment required; 10% off seniors/military Mon and Wed",
         "link": "https://mathishouse600main.com/the-tea-room-at-600-main/"
-      },
-      {
-        "name": "Christmas Name That Tune Bingo",
-        "datetime": "Wed Dec 9, 2026 \u00b7 6:30 PM",
-        "place": "Mathis House, 600 Main Street, Toms River",
-        "price": "$25 per person",
-        "link": "https://mathishouse600main.com/upcoming-inn-events/"
-      },
-      {
-        "name": "Judy Collins \u2013 Sweet Judy Blue Eyes: Farewell",
-        "datetime": "Wed Dec 9, 2026 \u00b7 7 PM",
-        "place": "Grunin Center Main Stage, 1 College Drive, Toms River",
-        "price": "$70 / $65",
-        "link": "https://www.grunincenter.org/events/judy-collins-sweet-judy-blue-eyes-farewell/"
-      },
-      {
-        "name": "WREP: When Radio Entertained People",
-        "datetime": "Wed Dec 9, 2026 \u00b7 music & trivia 6:30 PM; show 7\u20138:30 PM",
-        "place": "Ocean County Library Toms River Branch, Mancini Hall, 101 Washington Street, Toms River",
-        "price": "Free (Friends-sponsored)",
-        "link": "https://theoceancountylibrary.libnet.info/event/17487045"
       },
       {
         "name": "Pasta Making with Grandma and Grandpa with Italian Dinner",
