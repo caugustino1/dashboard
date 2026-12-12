@@ -5,7 +5,7 @@
     "tz": "America/New_York"
   },
   "deals": {
-    "as_of": "2026-12-11 07:49 AM ET",
+    "as_of": "2026-12-12 07:49 AM ET",
     "items": [
       {
         "name": "KAYALI Vanilla | 28 EDP",
@@ -20,7 +20,7 @@
           "1.5ml": "$4.00"
         },
         "promo": "Subscribe and get 10% off your first order!",
-        "as_of": "2026-12-11 07:49 AM ET",
+        "as_of": "2026-12-12 07:49 AM ET",
         "note": "List prices shown; sale prices may apply at checkout"
       },
       {
@@ -49,7 +49,7 @@
           "1.5ml": "$4.00"
         },
         "promo": "Subscribe and get 10% off your first order!",
-        "as_of": "2026-12-11 07:49 AM ET",
+        "as_of": "2026-12-12 07:49 AM ET",
         "note": "List prices shown; sale prices may apply at checkout"
       },
       {
@@ -64,7 +64,7 @@
           "1.5ml": "$4.00"
         },
         "promo": "Subscribe and get 10% off your first order!",
-        "as_of": "2026-12-11 07:49 AM ET",
+        "as_of": "2026-12-12 07:49 AM ET",
         "note": "List prices shown; sale prices may apply at checkout"
       },
       {
@@ -136,7 +136,7 @@
   },
   "fun_things": {
     "source": "Fun Things To Do bot",
-    "as_of": "2026-12-11 07:49 AM ET",
+    "as_of": "2026-12-12 07:49 AM ET",
     "items": [
       {
         "name": "Holiday Victorian Afternoon Tea",
@@ -144,27 +144,6 @@
         "place": "Mathis House, 600 Main Street, Toms River",
         "price": "Reservations and advance payment required; 10% off seniors/military Mon and Wed",
         "link": "https://mathishouse600main.com/the-tea-room-at-600-main/"
-      },
-      {
-        "name": "Discarded Worlds! Astronomical Ideas That Were Almost Correct\u2026",
-        "datetime": "Fri Dec 11, 2026 \u00b7 7 PM",
-        "place": "Robert J. Novins Planetarium, Ocean County College, 1 College Drive, Toms River",
-        "price": "Free public lecture",
-        "link": "https://www.ocean.edu/event/discarded-worlds-astronomical-ideas-that-were-almost-correct/2026-12-11/"
-      },
-      {
-        "name": "Christmas Bridgerton Murder Mystery",
-        "datetime": "Fri Dec 11, 2026 \u00b7 7 PM",
-        "place": "Mathis House, 600 Main Street, Toms River",
-        "price": "$75 adults; 10% off seniors 65+/military",
-        "link": "https://mathishouse600main.com/upcoming-inn-events/"
-      },
-      {
-        "name": "Westminster Concert Bell Choir",
-        "datetime": "Fri Dec 11, 2026 \u00b7 7 PM",
-        "place": "Grunin Center Main Stage, 1 College Drive, Toms River",
-        "price": "$25",
-        "link": "https://www.grunincenter.org/events/westminster-concert-bell-choir/"
       },
       {
         "name": "Broadway for the Holidays",
