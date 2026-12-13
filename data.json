@@ -5,7 +5,7 @@
     "tz": "America/New_York"
   },
   "deals": {
-    "as_of": "2026-12-12 07:49 AM ET",
+    "as_of": "2026-12-13 07:52 AM ET",
     "items": [
       {
         "name": "KAYALI Vanilla | 28 EDP",
@@ -20,7 +20,7 @@
           "1.5ml": "$4.00"
         },
         "promo": "Subscribe and get 10% off your first order!",
-        "as_of": "2026-12-12 07:49 AM ET",
+        "as_of": "2026-12-13 07:52 AM ET",
         "note": "List prices shown; sale prices may apply at checkout"
       },
       {
@@ -49,7 +49,7 @@
           "1.5ml": "$4.00"
         },
         "promo": "Subscribe and get 10% off your first order!",
-        "as_of": "2026-12-12 07:49 AM ET",
+        "as_of": "2026-12-13 07:52 AM ET",
         "note": "List prices shown; sale prices may apply at checkout"
       },
       {
@@ -64,7 +64,7 @@
           "1.5ml": "$4.00"
         },
         "promo": "Subscribe and get 10% off your first order!",
-        "as_of": "2026-12-12 07:49 AM ET",
+        "as_of": "2026-12-13 07:52 AM ET",
         "note": "List prices shown; sale prices may apply at checkout"
       },
       {
@@ -136,7 +136,7 @@
   },
   "fun_things": {
     "source": "Fun Things To Do bot",
-    "as_of": "2026-12-12 07:49 AM ET",
+    "as_of": "2026-12-13 07:52 AM ET",
     "items": [
       {
         "name": "Holiday Victorian Afternoon Tea",
@@ -151,34 +151,6 @@
         "place": "Grunin Center Black Box Theater, Bldg 11B, 1 College Drive, Toms River",
         "price": "$26 adults, $24 seniors, $22 students",
         "link": "https://www.grunincenter.org/events/broadway-for-the-holidays/"
-      },
-      {
-        "name": "The Nutcracker",
-        "datetime": "Sat Dec 12, 2026 \u00b7 1 PM & 4 PM",
-        "place": "Grunin Center Main Stage, 1 College Drive, Toms River",
-        "price": "$20 adults, $17 children 12 and under",
-        "link": "https://www.grunincenter.org/events/the-nutcracker/"
-      },
-      {
-        "name": "Winter Solstice Celebration",
-        "datetime": "Sat Dec 12, 2026 \u00b7 10 AM\u20132 PM",
-        "place": "Cooper Environmental Center, Cattus Island County Park, 1170 Cattus Island Blvd, Toms River",
-        "price": "Free",
-        "link": "https://oceancountytourism.com/event/winter-solstice-celebration-2/"
-      },
-      {
-        "name": "OCL Book Fest 2026: Cozy Up",
-        "datetime": "Sat Dec 12, 2026 \u00b7 10 AM\u20133 PM",
-        "place": "Ocean County Library, Toms River Branch",
-        "price": "See event page",
-        "link": "https://theoceancountylibrary.libnet.info/event/17135345"
-      },
-      {
-        "name": "Yule Tide High Tea",
-        "datetime": "Sat Dec 12, 2026 \u00b7 7 PM",
-        "place": "Mathis House, 600 Main Street, Toms River",
-        "price": "$75 adults; 10% off seniors 65+/military",
-        "link": "https://mathishouse600main.com/upcoming-inn-events/"
       },
       {
         "name": "Family/Pet Photos with Santa Claus at Cattus Island",
