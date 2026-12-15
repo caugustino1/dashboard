@@ -5,7 +5,7 @@
     "tz": "America/New_York"
   },
   "deals": {
-    "as_of": "2026-12-14 07:49 AM ET",
+    "as_of": "2026-12-15 07:50 AM ET",
     "items": [
       {
         "name": "KAYALI Vanilla | 28 EDP",
@@ -20,7 +20,7 @@
           "1.5ml": "$4.00"
         },
         "promo": "Subscribe and get 10% off your first order!",
-        "as_of": "2026-12-14 07:49 AM ET",
+        "as_of": "2026-12-15 07:50 AM ET",
         "note": "List prices shown; sale prices may apply at checkout"
       },
       {
@@ -49,7 +49,7 @@
           "1.5ml": "$4.00"
         },
         "promo": "Subscribe and get 10% off your first order!",
-        "as_of": "2026-12-14 07:49 AM ET",
+        "as_of": "2026-12-15 07:50 AM ET",
         "note": "List prices shown; sale prices may apply at checkout"
       },
       {
@@ -64,7 +64,7 @@
           "1.5ml": "$4.00"
         },
         "promo": "Subscribe and get 10% off your first order!",
-        "as_of": "2026-12-14 07:49 AM ET",
+        "as_of": "2026-12-15 07:50 AM ET",
         "note": "List prices shown; sale prices may apply at checkout"
       },
       {
@@ -136,7 +136,7 @@
   },
   "fun_things": {
     "source": "Fun Things To Do bot",
-    "as_of": "2026-12-14 07:49 AM ET",
+    "as_of": "2026-12-15 07:50 AM ET",
     "items": [
       {
         "name": "Holiday Victorian Afternoon Tea",
@@ -151,27 +151,6 @@
         "place": "Grunin Center Black Box Theater, Bldg 11B, 1 College Drive, Toms River",
         "price": "$26 adults, $24 seniors, $22 students",
         "link": "https://www.grunincenter.org/events/broadway-for-the-holidays/"
-      },
-      {
-        "name": "GPAA Winter Dance Showcase: The Nutcracker",
-        "datetime": "Mon Dec 14, 2026 \u00b7 5 PM & 7:30 PM",
-        "place": "Grunin Center Main Stage, 1 College Drive, Toms River",
-        "price": "$15 (tickets on sale soon)",
-        "link": "https://www.grunincenter.org/events/gpaa-winter-dance-showcase-the-nutcracker/"
-      },
-      {
-        "name": "Toms River Multigenerational Orchestra Concert",
-        "datetime": "Mon Dec 14, 2026 \u00b7 7 PM",
-        "place": "Holiday City, Toms River",
-        "price": "See event page",
-        "link": "https://www.trmo.org/2026/08/17/concert-schedule/"
-      },
-      {
-        "name": "Free Trivia Night at Battle River Brewery",
-        "datetime": "Mon Dec 14, 2026 \u00b7 7:30 PM",
-        "place": "Battle River Brewing, 69 Main Street, Toms River",
-        "price": "Free (food and drinks purchased separately)",
-        "link": "https://oceancountytourism.com/event/free-trivia-night-at-battle-river-brewery/2026-12-14/"
       },
       {
         "name": "Pictures with Santa and Free Ice Skating at Winding River",
